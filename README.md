@@ -2,34 +2,56 @@
 
 # 메이플 체크 · MapleCheck
 
-[![Windows용 메이플 체크 다운로드 · Download MapleCheck for Windows](docs/download.svg)](https://github.com/NAMYUN01/MapleCheck/releases/download/v1.1.0/MapleCheck-1.1.0.exe)
+[![웹에서 바로 실행 · Open MapleCheck in your browser](docs/web.svg)](https://namyun01.github.io/MapleCheck/) [![Windows용 메이플 체크 다운로드 · Download MapleCheck for Windows](docs/download.svg)](https://github.com/NAMYUN01/MapleCheck/releases/download/v1.1.0/MapleCheck-1.1.0.exe)
 
-[Windows 64비트 실행 파일 받기](https://github.com/NAMYUN01/MapleCheck/releases/download/v1.1.0/MapleCheck-1.1.0.exe)　·　[모든 버전 / All releases](https://github.com/NAMYUN01/MapleCheck/releases)
+**웹사이트 / Website**　<https://namyun01.github.io/MapleCheck/>
 
-GMS Heroic의 캐릭터별 체크리스트, 보스 일정, 결정석 수입과 해방 예정일을 관리하는 Windows 위젯입니다.
+GMS 히로익에서 캐릭터별 숙제, 보스 일정, 결정석 수입과 해방 예정일을 관리하세요. 웹 버전은 설치나 로그인 없이 바로 사용할 수 있습니다.
 
-A Windows desktop widget for GMS Heroic. Track daily tasks, plan boss runs and compare your crystal income with your weekly and monthly goals.
+Track daily and weekly tasks, boss runs, crystal income and liberation dates for your GMS Heroic characters. Open the web app without installing anything or signing in.
 
-**KRONOS · HYPERION**　 / 　[한국어 사용법](docs/guide.md)　 / 　[English guide](docs/guide-en.md)　 / 　[Release notes](docs/release.md)
+[**서버 등록 / World setup**](#world-setup) · [한국어 사용법](docs/guide.md) · [English guide](docs/guide-en.md) · [Release notes](docs/release.md) · [All releases](https://github.com/NAMYUN01/MapleCheck/releases)
 
-## 다운로드 · Download
+## 시작하기 · Getting started
 
-[**MapleCheck-1.1.0.exe**](https://github.com/NAMYUN01/MapleCheck/releases/download/v1.1.0/MapleCheck-1.1.0.exe)　·　Windows 10 / 11 x64　·　.NET Framework 4.8　·　Microsoft Edge WebView2 Runtime
+- **Web**　[브라우저에서 실행 / Open in browser](https://namyun01.github.io/MapleCheck/) · KRONOS & HYPERION
+- **Windows**　[**MapleCheck-1.1.0.exe**](https://github.com/NAMYUN01/MapleCheck/releases/download/v1.1.0/MapleCheck-1.1.0.exe)　·　Windows 10 / 11 x64　·　.NET Framework 4.8　·　Microsoft Edge WebView2 Runtime
 
-한국어와 영어를 한 파일에서 지원합니다. 처음에는 한국어로 열립니다. 상단 테마 버튼 왼쪽의 **ENG**를 눌러 영어로, **KOR**를 눌러 한국어로 바꿀 수 있습니다.
-
-Click **ENG** just to the left of the theme button to switch to English. Click **KOR** to switch back. MapleCheck remembers your choice and shares the same records in both languages.
+오른쪽 위 테마 버튼 왼쪽의 **ENG**를 누르면 영어로, **KOR**를 누르면 한국어로 전환됩니다.<br>
+Use **ENG** or **KOR** beside the theme button to switch languages. Both languages share the same records.
 
 | 한국어 | English |
 |:---:|:---:|
 | [![한국어 화면](docs/screenshots/overview.png)](docs/screenshots/overview.png) | [![English dashboard](docs/screenshots/english.png)](docs/screenshots/english.png) |
 
-예시 화면에는 가상 캐릭터를 사용했습니다. 처음 실행하면 빈 목록이 열립니다.  
+예시 화면에는 가상 캐릭터를 사용했습니다. 처음 실행하면 빈 목록이 열립니다.<br>
 Screenshots use fictional characters. Your first launch starts with an empty list.
+
+<a name="world-setup"></a>
+
+## 서버 등록 · World setup
+
+**크로노스**(KRONOS)와 **하이페리온**(HYPERION)은 기본 서버입니다. 별도 설정 없이 닉네임으로 캐릭터를 조회할 수 있습니다.<br>
+**KRONOS and HYPERION** support character lookup by name without any setup.
+
+### 챌린저스·관아 추가 · Challengers and Quanna
+
+**1.** 오른쪽 위 **전체 서버** 옆의 설정 버튼을 누르고 **기간제 서버 설정**을 펼치세요.<br>
+Click the **World settings** button beside **All worlds** in the top right, then expand **Event worlds**.
+
+[![전체 서버 오른쪽의 서버 설정 버튼 · World settings button beside All worlds](docs/screenshots/world-settings.jpg)](docs/screenshots/world-settings.jpg)
+
+**2.** 원하는 서버의 **사용**을 체크하고 **GMS 기준**으로 시작일과 종료일을 입력한 뒤 **적용**을 누르세요. 종료일 당일까지 사용할 수 있습니다.<br>
+Check **Enabled** for the world you want, enter the start and end dates in **GMS time**, then click **Apply**. The end date is included.
+
+[![챌린저스와 관아의 사용 체크박스, 시작일, 종료일 및 적용 버튼 · Event world dates and Apply button](docs/screenshots/event-worlds.jpg)](docs/screenshots/event-worlds.jpg)
+
+**3.** 운영 기간 중 **보스 체크리스트 → ＋ 캐릭터**에서 해당 서버를 선택하고 캐릭터 정보를 직접 입력하세요. **관아는 수입 집계에서 제외됩니다.**<br>
+While the world is active, choose it in **Boss Checklist → + Character** and enter your character details manually. **Quanna is excluded from income totals.**
 
 ## 캐릭터 조회 · Character lookup
 
-1. **보스 체크리스트 → ＋ 캐릭터**에서 **크로노스(KRONOS)** 또는 **하이페리온(HYPERION)**을 선택하세요.
+1. **보스 체크리스트 → ＋ 캐릭터**에서 **크로노스** 또는 **하이페리온**을 선택하세요.
 2. 닉네임을 입력하고 **조회** 또는 **Enter**를 누르세요. 공개 랭킹에서 일치하는 캐릭터의 레벨, 직업과 프로필 이미지를 가져옵니다. 조회가 되지 않으면 직접 입력할 수도 있습니다.
 3. **추가 후 보스 설정**에서 난이도와 파티 인원을 선택하세요. 상단 서버 목록으로 서버별 내역과 전체 합계를 전환합니다.
 
@@ -57,8 +79,13 @@ Use the **Liberation Calculator** below the boss schedule to plan Genesis, Desti
 
 ## 저장과 개인정보 · Data and privacy
 
-- 기록은 `%LOCALAPPDATA%\MapleCheck`에 저장됩니다. 업데이트 전에 **위젯 설정 → 백업 저장**을 권장합니다. 백업에는 캐릭터 정보와 참고 이미지가 포함됩니다.
-- 닉네임을 직접 조회할 때만 넥슨 공개 랭킹에 검색 요청을 보냅니다. 보스 격파와 드랍템은 직접 체크합니다.
-- Data stays on your computer. Keep your backup files private. Using **Look up** sends your character name to Nexon’s public rankings and requests an available profile image.
-- MapleCheck is an unofficial companion tool. Crystal prices and liberation projections are estimates and may change with game updates.
+- **웹** 기록은 현재 브라우저에 저장됩니다. 기기나 브라우저를 바꾸거나 사이트 데이터를 삭제하기 전에 **설정 → 백업 저장**으로 JSON 파일을 보관하세요.
+- **Windows** 기록은 `%LOCALAPPDATA%\MapleCheck`에 저장됩니다. **위젯 설정 → 백업 저장**으로 백업할 수 있습니다.
+- **기록 이전**　[이전 웹사이트](https://maplecheck-heroic.qwerty14725891.chatgpt.site/)나 Windows 앱에서 백업한 JSON 파일을 새 웹사이트의 **설정 → 백업 복원**에서 불러오세요. 복원하면 현재 기록과 설정이 백업 내용으로 교체됩니다.
+- **개인정보**　캐릭터를 조회할 때만 서버와 닉네임으로 넥슨 공개 랭킹을 검색합니다. 웹 버전은 MapleCheck 조회 서버를 거칩니다. 보스 격파와 드랍템은 직접 기록합니다.
 
+Web records stay in the current browser. The Windows app stores its own data locally. To move records, use **Export backup** on the [original site](https://maplecheck-heroic.qwerty14725891.chatgpt.site/) or in the Windows app, then choose **Settings → Restore backup** on the new site. Restoring replaces your current data and settings. Keep the JSON file private.
+
+Only character lookups send a world and nickname to Nexon’s public rankings. The web app routes these requests through the MapleCheck lookup server.
+
+MapleCheck is an unofficial companion tool. Crystal prices and liberation projections are estimates and may change with game updates.
